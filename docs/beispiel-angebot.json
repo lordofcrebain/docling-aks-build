@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "filename": "angebot.docx",
+    "format": "docx",
+    "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "family": "word",
+    "size_bytes": 40021,
+    "sha256": "d8f4e6e842be3f0dd107c04ef7d73128efb44112d4f219ed8fe51c37ec4d2b8d"
+  },
+  "metadata": {
+    "title": "Angebot KI-Workshop",
+    "subject": "Angebot 2026-117",
+    "author": "Max Mustermann",
+    "created": "2013-12-23T23:15:00Z",
+    "modified": "2013-12-23T23:15:00Z"
+  },
+  "summary": {
+    "blocks": 18,
+    "headings": 6,
+    "tables": 1,
+    "pictures": 1,
+    "characters": 518
+  },
+  "outline": [
+    {
+      "block_id": "b1",
+      "text": "Angebot KI-Workshop",
+      "level": 0
+    },
+    {
+      "block_id": "b2",
+      "text": "1 Ausgangslage",
+      "level": 1
+    },
+    {
+      "block_id": "b4",
+      "text": "2 Leistungsumfang",
+      "level": 1
+    },
+    {
+      "block_id": "b5",
+      "text": "2.1 Workshop-Module",
+      "level": 2
+    },
+    {
+      "block_id": "b9",
+      "text": "2.2 Ablauf",
+      "level": 2
+    },
+    {
+      "block_id": "b13",
+      "text": "3 Kosten",
+      "level": 1
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "title",
+      "text": "Angebot KI-Workshop",
+      "level": 0
+    },
+    {
+      "id": "b2",
+      "type": "heading",
+      "text": "1 Ausgangslage",
+      "level": 1,
+      "section_path": [
+        "Angebot KI-Workshop"
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "paragraph",
+      "text": "Die Stadtwerke Beispielstadt möchten Einsatzfelder für generative KI im Kundenservice identifizieren. Grundlage sind 4.200 Kundenanfragen pro Monat.",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "1 Ausgangslage"
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "heading",
+      "text": "2 Leistungsumfang",
+      "level": 1,
+      "section_path": [
+        "Angebot KI-Workshop"
+      ]
+    },
+    {
+      "id": "b5",
+      "type": "heading",
+      "text": "2.1 Workshop-Module",
+      "level": 2,
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang"
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "list_item",
+      "text": "Use-Case-Ideation mit Fachbereichen",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.1 Workshop-Module"
+      ],
+      "list": {
+        "ordered": false,
+        "marker": null,
+        "depth": 0
+      }
+    },
+    {
+      "id": "b7",
+      "type": "list_item",
+      "text": "Bewertung nach Nutzen und Machbarkeit",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.1 Workshop-Module"
+      ],
+      "list": {
+        "ordered": false,
+        "marker": null,
+        "depth": 0
+      }
+    },
+    {
+      "id": "b8",
+      "type": "list_item",
+      "text": "Roadmap und nächste Schritte",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.1 Workshop-Module"
+      ],
+      "list": {
+        "ordered": false,
+        "marker": null,
+        "depth": 0
+      }
+    },
+    {
+      "id": "b9",
+      "type": "heading",
+      "text": "2.2 Ablauf",
+      "level": 2,
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "list_item",
+      "text": "Vorgespräch (remote)",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.2 Ablauf"
+      ],
+      "list": {
+        "ordered": true,
+        "marker": "1.",
+        "depth": 0
+      }
+    },
+    {
+      "id": "b11",
+      "type": "list_item",
+      "text": "Workshop vor Ort",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.2 Ablauf"
+      ],
+      "list": {
+        "ordered": true,
+        "marker": "2.",
+        "depth": 0
+      }
+    },
+    {
+      "id": "b12",
+      "type": "list_item",
+      "text": "Ergebnisdokumentation",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.2 Ablauf"
+      ],
+      "list": {
+        "ordered": true,
+        "marker": "3.",
+        "depth": 0
+      }
+    },
+    {
+      "id": "b13",
+      "type": "heading",
+      "text": "3 Kosten",
+      "level": 1,
+      "section_path": [
+        "Angebot KI-Workshop"
+      ]
+    },
+    {
+      "id": "b14",
+      "type": "table",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "3 Kosten"
+      ],
+      "table_id": "t1",
+      "text": "Tabelle t1 (5x4)"
+    },
+    {
+      "id": "b15",
+      "type": "paragraph",
+      "text": "Alle Preise zzgl. gesetzlicher MwSt. Gültig bis 31.01.2027.",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "3 Kosten"
+      ]
+    },
+    {
+      "id": "b16",
+      "type": "picture",
+      "section_path": [
+        "Angebot KI-Workshop",
+        "3 Kosten"
+      ],
+      "picture_id": "p1",
+      "text": ""
+    },
+    {
+      "id": "b17",
+      "type": "page_header",
+      "text": "Muster GmbH | Vertraulich"
+    },
+    {
+      "id": "b18",
+      "type": "page_footer",
+      "text": "Seite 1 | Angebot 2026-117"
+    }
+  ],
+  "tables": [
+    {
+      "id": "t1",
+      "block_id": "b14",
+      "caption": null,
+      "num_rows": 5,
+      "num_cols": 4,
+      "header_rows": 1,
+      "header_source": "document",
+      "columns": [
+        "Position",
+        "Leistung",
+        "Personentage",
+        "Betrag (EUR)"
+      ],
+      "rows": [
+        [
+          "1",
+          "Vorbereitung",
+          "1,5",
+          "2.100,00"
+        ],
+        [
+          "2",
+          "Workshop-Durchführung",
+          "2,0",
+          "2.800,00"
+        ],
+        [
+          "3",
+          "Dokumentation",
+          "1,0",
+          "1.400,00"
+        ],
+        [
+          "Summe netto",
+          "Summe netto",
+          "Summe netto",
+          "6.300,00"
+        ]
+      ],
+      "merged_cells": [
+        {
+          "row": 4,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 3,
+          "text": "Summe netto"
+        }
+      ],
+      "markdown": "| Position    | Leistung              | Personentage   | Betrag (EUR)   |\n|-------------|-----------------------|----------------|----------------|\n| 1           | Vorbereitung          | 1,5            | 2.100,00       |\n| 2           | Workshop-Durchführung | 2,0            | 2.800,00       |\n| 3           | Dokumentation         | 1,0            | 1.400,00       |\n| Summe netto | Summe netto           | Summe netto    | 6.300,00       |"
+    }
+  ],
+  "pictures": [
+    {
+      "id": "p1",
+      "block_id": "b16"
+    }
+  ],
+  "markdown": "# Angebot KI-Workshop\n\n## 1 Ausgangslage\n\nDie Stadtwerke Beispielstadt möchten Einsatzfelder für generative KI im Kundenservice identifizieren. Grundlage sind 4.200 Kundenanfragen pro Monat.\n\n## 2 Leistungsumfang\n\n### 2.1 Workshop-Module\n\n- Use-Case-Ideation mit Fachbereichen\n- Bewertung nach Nutzen und Machbarkeit\n- Roadmap und nächste Schritte\n\n### 2.2 Ablauf\n\n1. Vorgespräch (remote)\n2. Workshop vor Ort\n3. Ergebnisdokumentation\n\n## 3 Kosten\n\n| Position    | Leistung              | Personentage   | Betrag (EUR)   |\n|-------------|-----------------------|----------------|----------------|\n| 1           | Vorbereitung          | 1,5            | 2.100,00       |\n| 2           | Workshop-Durchführung | 2,0            | 2.800,00       |\n| 3           | Dokumentation         | 1,0            | 1.400,00       |\n| Summe netto | Summe netto           | Summe netto    | 6.300,00       |\n\nAlle Preise zzgl. gesetzlicher MwSt. Gültig bis 31.01.2027.\n\n<!-- image -->",
+  "chunks": [
+    {
+      "id": "c1",
+      "text": "Angebot KI-Workshop\n1 Ausgangslage\nDie Stadtwerke Beispielstadt möchten Einsatzfelder für generative KI im Kundenservice identifizieren. Grundlage sind 4.200 Kundenanfragen pro Monat.",
+      "headings": [
+        "Angebot KI-Workshop",
+        "1 Ausgangslage"
+      ],
+      "pages": [],
+      "block_ids": [
+        "b3"
+      ],
+      "token_estimate": 53
+    },
+    {
+      "id": "c2",
+      "text": "Angebot KI-Workshop\n2 Leistungsumfang\n2.1 Workshop-Module\n- Use-Case-Ideation mit Fachbereichen\n- Bewertung nach Nutzen und Machbarkeit\n- Roadmap und nächste Schritte",
+      "headings": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.1 Workshop-Module"
+      ],
+      "pages": [],
+      "block_ids": [
+        "b6",
+        "b7",
+        "b8"
+      ],
+      "token_estimate": 48
+    },
+    {
+      "id": "c3",
+      "text": "Angebot KI-Workshop\n2 Leistungsumfang\n2.2 Ablauf\n1. Vorgespräch (remote)\n2. Workshop vor Ort\n3. Ergebnisdokumentation",
+      "headings": [
+        "Angebot KI-Workshop",
+        "2 Leistungsumfang",
+        "2.2 Ablauf"
+      ],
+      "pages": [],
+      "block_ids": [
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "token_estimate": 34
+    },
+    {
+      "id": "c4",
+      "text": "Angebot KI-Workshop\n3 Kosten\n| Position    | Leistung              | Personentage   | Betrag (EUR)   |\n|-------------|-----------------------|----------------|----------------|\n| 1           | Vorbereitung          | 1,5            | 2.100,00       |\n| 2           | Workshop-Durchführung | 2,0            | 2.800,00       |\n| 3           | Dokumentation         | 1,0            | 1.400,00       |\n| Summe netto | Summe netto           | Summe netto    | 6.300,00       |\nAlle Preise zzgl. gesetzlicher MwSt. Gültig bis 31.01.2027.",
+      "headings": [
+        "Angebot KI-Workshop",
+        "3 Kosten"
+      ],
+      "pages": [],
+      "block_ids": [
+        "b14",
+        "b15"
+      ],
+      "token_estimate": 152
+    }
+  ],
+  "processing": {
+    "engine": "docling",
+    "engine_version": "2.156.0",
+    "doc2json_version": "0.1.0",
+    "status": "success",
+    "ocr": "auto",
+    "ocr_engine": null,
+    "duration_ms": 0,
+    "warnings": []
+  }
+}
