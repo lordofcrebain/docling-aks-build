@@ -1,0 +1,16 @@
+# Lokaler Betrieb: docker compose up --build, danach http://localhost:8000/docs
+services:
+  doc2json:
+    build: .
+    image: doc2json:local
+    ports:
+      - "8000:8000"
+    environment:
+      DOC2JSON_API_KEYS: ${DOC2JSON_API_KEYS:-local-dev-key}
+      DOC2JSON_MAX_CONCURRENT: "1"
+      DOC2JSON_OCR_LANG: "deu,eng"
+    deploy:
+      resources:
+        limits:
+          cpus: "4"
+          memory: 8g
